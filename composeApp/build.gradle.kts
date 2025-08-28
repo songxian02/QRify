@@ -45,6 +45,7 @@ kotlin {
             implementation(compose.components.uiToolingPreview)
             implementation(libs.androidx.lifecycle.viewmodelCompose)
             implementation(libs.androidx.lifecycle.runtimeCompose)
+            implementation("network.chaintech:qr-kit:1.0.8")
         }
         commonTest.dependencies {
             implementation(libs.kotlin.test)
